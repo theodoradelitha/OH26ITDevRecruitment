@@ -1,0 +1,11 @@
+<svg width="175" height="175" viewBox="0 0 175 175" fill="none" xmlns="http://www.w3.org/2000/svg">
+<title>Hero Countdown Ring</title>
+<circle cx="87.0122" cy="87.0122" r="85.0051" transform="rotate(-35.239 87.0122 87.0122)" stroke="url(#paint0_radial_36_9698)" stroke-width="4" stroke-linejoin="round"/>
+<defs>
+<radialGradient id="paint0_radial_36_9698" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(109.707 11.9446) rotate(105.381) scale(161.005)">
+<stop stop-color="#FDDFFF" stop-opacity="0.79"/>
+<stop offset="0.615385" stop-color="#B89CEF"/>
+<stop offset="1" stop-color="#310656"/>
+</radialGradient>
+</defs>
+</svg>

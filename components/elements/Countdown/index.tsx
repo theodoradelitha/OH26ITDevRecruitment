@@ -11,7 +11,8 @@ const BlockTime = ({
   classNameType,
   classNameBlock,
   background,
-}: CountdownProps) => {
+  ringImage,
+}: CountdownProps & { ringImage?: string }) => {
   return (
     <div className="font-league relative flex flex-col items-center">
       {background && (
@@ -20,6 +21,14 @@ const BlockTime = ({
           className="absolute -z-1 h-35 w-35 max-w-none md:h-90 md:w-90"
           draggable={false}
           src={background}
+        />
+      )}
+      {ringImage && (
+        <Image
+          alt="countdown ring"
+          className="absolute -z-2 h-35 w-35 max-w-none scale-[0.67] md:h-90 md:w-90"
+          draggable={false}
+          src={ringImage}
         />
       )}
       <div
@@ -54,12 +63,14 @@ const Countdown = ({
   displayDate = false,
   classNameType,
   classNameBlock,
+  ringImage,
   onComplete,
 }: {
   targetDate: Date;
   displayDate?: boolean;
   classNameType?: string;
   classNameBlock?: string;
+  ringImage?: string;
   onComplete?: () => void;
 }) => {
   const defaultRemainingTime = {
@@ -150,6 +161,7 @@ const Countdown = ({
         {countdownBlocks.map((block) => (
           <BlockTime
             background="/design-system/bola-ubi 2.svg"
+            ringImage={ringImage}
             classNameBlock={classNameBlock}
             classNameType={classNameType}
             date={block.date}
