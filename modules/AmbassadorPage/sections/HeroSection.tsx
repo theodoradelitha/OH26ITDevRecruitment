@@ -7,7 +7,7 @@ export const HeroSection = () => {
   return (
     <section
       id="hero"
-      className="relative flex min-h-screen w-full flex-col items-center justify-center overflow-hidden bg-gradient-to-b from-[#040F27] to-[#0C265E] p-8 pb-45 md:pb-8"
+      className="relative flex min-h-screen w-full flex-col items-center justify-center overflow-hidden bg-gradient-to-b from-[#040F27] to-secondary-80 p-8 pb-45 md:pb-8"
     >
       <img
         src="/design-system/hero-pillars.svg"
