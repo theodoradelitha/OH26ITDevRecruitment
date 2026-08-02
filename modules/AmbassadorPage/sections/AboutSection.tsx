@@ -19,7 +19,7 @@ export const AboutSection = () => {
   return (
     <section
       id="about"
-      className="from-secondary-80 to-primary-70 relative flex flex-col items-center justify-center overflow-hidden bg-gradient-to-b p-4 py-16 md:p-8 md:py-32"
+      className="relative flex flex-col items-center justify-center overflow-hidden p-4 py-16 md:p-8 md:py-32"
     >
       <img
         src="/design-system/about-fog-mobile.svg"
