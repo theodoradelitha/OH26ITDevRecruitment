@@ -1,0 +1,33 @@
+<svg width="390" height="585" viewBox="0 0 390 585" fill="none" xmlns="http://www.w3.org/2000/svg">
+<title>About Fog Mobile</title>
+<g opacity="0.29">
+<g opacity="0.5" filter="url(#filter0_f_15_265)">
+<path d="M170.211 152.828C142.954 103.573 82.6701 142.356 82.6701 142.356L19.3182 164.055C19.3182 164.055 110.834 155.183 102.774 179.098C94.714 203.014 85.0273 202.07 70.3108 219.236C21.299 276.404 -113.587 269.877 -67.0607 373.648C-34.5673 446.121 28.212 353.627 52.8423 433.128C79.1508 518.047 -13.6032 592.356 -13.6032 592.356C-13.6032 592.356 161.525 532.077 114.125 416.517C80.9989 335.759 -0.270887 429.217 -15.204 339.177C-29.8771 250.705 24.4368 259.874 48.2516 254.313C79.236 247.078 205.33 216.292 170.211 152.828Z" fill="url(#paint0_linear_15_265)"/>
+</g>
+</g>
+<g opacity="0.29">
+<g opacity="0.5" filter="url(#filter1_f_15_265)">
+<path d="M136.892 334.607C134.029 278.385 205.703 279.487 205.703 279.487L270.96 264.461C270.96 264.461 188.558 305.252 208.032 321.305C227.505 337.359 235.233 331.442 256.795 338.248C328.604 360.915 439.704 284.145 454.99 396.838C465.666 475.541 363.511 430.145 384.576 510.664C407.075 596.67 525.082 610.795 525.082 610.795C525.082 610.795 344.531 652.083 323.762 528.918C309.249 442.845 427.614 479.296 392.75 394.948C358.493 312.068 317.21 348.534 294.05 356.388C263.918 366.605 140.58 407.046 136.892 334.607Z" fill="url(#paint1_linear_15_265)"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_f_15_265" x="-136.673" y="67.8481" width="373.006" height="584.508" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="30" result="effect1_foregroundBlur_15_265"/>
+</filter>
+<filter id="filter1_f_15_265" x="76.8081" y="204.461" width="508.274" height="472.985" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="30" result="effect1_foregroundBlur_15_265"/>
+</filter>
+<linearGradient id="paint0_linear_15_265" x1="13.2969" y1="168.057" x2="205.514" y2="457.221" gradientUnits="userSpaceOnUse">
+<stop stop-color="#76F1F9"/>
+<stop offset="1" stop-color="#498BE2"/>
+</linearGradient>
+<linearGradient id="paint1_linear_15_265" x1="278.187" y1="264.68" x2="267.647" y2="611.742" gradientUnits="userSpaceOnUse">
+<stop stop-color="#76F1F9"/>
+<stop offset="1" stop-color="#498BE2"/>
+</linearGradient>
+</defs>
+</svg>
