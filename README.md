@@ -1,3 +1,21 @@
+# OH26 Ambassador Page - IT Dev Recruitment
+
+Live Preview: https://oh-26-it-dev-recruitment.vercel.app/
+
+## Tech Stack
+- Next.js
+- Tailwind CSS
+- TypeScript
+- Bun (Package Manager)
+
+## How to Run Locally
+1. Clone this repository
+2. Install dependencies using Bun:
+   `bun install`
+3. Run the development server:
+   `bun dev`
+4. Open [http://localhost:3000](http://localhost:3000) with your browser.
+
 ## some notes & workarounds
 
 i had to make a few tweaks while building this since some things were either not in the design system (DS) or behaving a bit weirdly:
