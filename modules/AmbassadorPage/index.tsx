@@ -15,7 +15,7 @@ export default function LandingPage() {
         <HeroSection />
         <AboutSection />
       </div>
-      <div className="from-primary-70 via-secondary-30 to-secondary-20 relative flex w-full flex-col overflow-hidden bg-gradient-to-b from-60% via-80%">
+      <div className="from-primary-70 to-secondary-30 relative flex w-full flex-col overflow-hidden bg-gradient-to-b from-38%">
         <ArchiveSection />
 
         {/* Transitional Crystals */}
