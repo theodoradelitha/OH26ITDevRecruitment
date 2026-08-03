@@ -1,40 +1,10 @@
-## Getting Started
-Hello future IT Developers!
-This is the repo which you'll clone and work on for the next week.
+## some notes & workarounds (lmaoo)
 
-Copy and run these commands to get the repo up and running on your machine.
+i had to make a few tweaks while building this since some things were either not in the design system (DS) or behaving a bit weirdly:
 
-First, you clone and remove the remote uri to the remote repo.
-```bash
-git clone https://github.com/JocimSus/oh26rec-template
-cd oh26rec-template/
-git remote remove origin
-```
-
-Then, you create a new repo on your account.
-![](https://zip.jocimsus.tech/u/oTMVB5.png)
-
-After that, copy the uri of the newly made repo.
-![](https://zip.jocimsus.tech/u/uEWNNm.png)
-
-After getting your own repo's url run these commands
-```bash
-git remote add origin YOUR_REPOSITORY_URL
-git add .
-git commit -m "Level 0: Clone Repo"
-git push -u origin main 
-```
-
-Finally, run the development server:
-```bash
-bun dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `@/modules/AmbassadorPage/index.tsx`. The page auto-updates as you edit the file.
-
-## Deploy on Vercel
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **hero section date position**: the "pendaftaran dibuka pada 22 agustus 2029" text placement was kinda arbitrary in the design. i decided to anchor it right on top of the buttons instead
+- **counter component**: the counter from the DS didn't have the ":" between the circles. i didn't want to overcomplicate it, so i just used the one provided in the DS.
+- **counter rings**: i added the rings around the counter circles by editing the `Countdown` component to accept a custom `ringImage` prop.
+- **projector cards**: the stat cards on the projector (in the about section) weren't in the DS. i ended up exporting them as SVGs and putting them onto the projector. used CSS grid to make them fit perfectly side-by-side
+- **sparkle & fog effect**: the effects in the about section doesn't look like how it looks in figma after putting it in the webpage (barely visible tbh), but i still put them where they are supposed to.
+- **RIP footer demo**: i commented out the entire footer demo file because it was throwing a weird error during the run checks.

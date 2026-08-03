@@ -1,33 +1,39 @@
 "use client";
 
-import { Button } from "@/components/ui/button";
+import {
+  HeroSection,
+  AboutSection,
+  ArchiveSection,
+  FAQSection,
+  ContactSection,
+} from "./sections";
 
 export default function LandingPage() {
   return (
-    <main>
-      <div className="mt-20 flex flex-col items-center justify-center gap-10">
-        <section className="flex flex-col items-center justify-center gap-2 font-semibold text-white">
-          <h1 className="text-h1">Start Here!</h1>
-          <h4 className="text-h4">Edit @/modules/AmbassadorPage/index.tsx</h4>
-          <h4 className="text-h4">
-            Open Design System to see your toolkit for this task
-          </h4>
-          <p className="text-sm text-white">
-            (@/components/ui and @/components/elements)
-          </p>
-        </section>
-        <section className="flex flex-col gap-2">
-          <p className="text-lg font-semibold text-white">
-            This is a button component
-          </p>
-          <Button
-            variant="primary"
-            className="bg-primary-40 hover:bg-primary-70 text-white"
-            onClick={() => window.open("/design-system", "_blank")}
-          >
-            Open Design System
-          </Button>
-        </section>
+    <main className="flex min-h-screen w-full flex-col">
+      <div className="via-secondary-80 to-primary-70 flex w-full flex-col bg-gradient-to-b from-[#040F27] via-50%">
+        <HeroSection />
+        <AboutSection />
+      </div>
+      <div className="from-primary-70 to-secondary-30 relative flex w-full flex-col overflow-hidden bg-gradient-to-b from-38%">
+        <ArchiveSection />
+
+        {/* Transitional Crystals */}
+        <div className="pointer-events-none relative z-20 w-full">
+          <img
+            src="/design-system/crystal-left.svg"
+            alt=""
+            className="absolute -top-45 -left-4 h-auto w-20 -translate-y-1/2 object-contain drop-shadow-xl md:-top-15 md:left-0 md:w-45"
+          />
+          <img
+            src="/design-system/crystal-right.svg"
+            alt=""
+            className="absolute -top-45 right-0 h-auto w-15 -translate-y-1/2 object-contain drop-shadow-xl md:-top-15 md:w-37"
+          />
+        </div>
+
+        <FAQSection />
+        <ContactSection />
       </div>
     </main>
   );
